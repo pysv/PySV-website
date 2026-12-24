@@ -8,10 +8,6 @@ members:
 - name: Python Academy
   logo: 1_logo_pythonacademy.gif
   url: https://www.python-academy.com
-- name: gocept gmbh & co. kg
-  logo: 2_gocept_logo_outline_neg.png
-  url: https://gocept.com
-  dark_bg: true
 - name: Zetwork
   logo: 3_zetwork.png
   url: https://www.zetwork.com
@@ -94,6 +90,3 @@ members:
 - name: FHNW - Fachhochschule Nordwestschweiz
   logo: 32_university-applied-sciences-arts-northwestern-switzerland-fhnw-logo.svg
   url: https://www.fhnw.ch/en/
-- name: PerFact Innovation GmbH & Co. KG
-  logo: 33_perfact-logo.svg
-  url: https://perfact.de/en/services/
