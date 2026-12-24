@@ -6,6 +6,8 @@ start_date: 2025-06-28
 ---
 end_date: 2025-06-29
 ---
+_discoverable: no
+---
 body:
 
 Die zweitägige Veranstaltung richtet sich an alle, die sich für die Programmiersprache Python und deren Einsatz interessieren - sei es im Bereich Web Development, Automatisierung, Scientific Computing oder einfach nur zum Spaß. Die Themen des PyCamps sind so vielfältig wie die Einsatzmöglichkeiten von Python selbst, denn das Programm wird - wie bei einem BarCamp üblich - von den Teilnehmenden selbst gestaltet.
